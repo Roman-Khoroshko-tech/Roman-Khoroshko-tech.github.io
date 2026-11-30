@@ -22,3 +22,6 @@
   font-weight: 700;
   line-height: 1;
 }
+.card > .description:last-child {
+  margin-bottom: 0;
+}

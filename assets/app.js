@@ -1,4 +1,4 @@
-import {statuses,icons,validateCatalog,filterTools} from './catalog.js?v=1.1.3';
+import {statuses,icons,validateCatalog,filterTools} from './catalog.js?v=1.1.6';
 const $=id=>document.getElementById(id);
 let tools=[],status='all';
 const theme=$('theme');
@@ -15,10 +15,14 @@ function card(t){
   if(t.iconLabel)icon.append(element('span','tool-icon-label',t.iconLabel));
   top.append(icon,element('span',`badge ${t.status}`,statuses[t.status]));
   c.append(top,element('h3','',t.name),element('p','description',t.description));
-  const bottom=element('div','card-bottom');bottom.append(element('span','',t.version?`Версія ${t.version}`:'Версію ще не випущено'));
-  if(available&&t.launchLabel)bottom.append(element('span','primary',t.launchLabel));
-  if(!available)bottom.append(element('span','',t.status==='planned'?'Незабаром':'Готується до публікації'));
-  c.append(bottom);return c;
+  if(!available||t.launchLabel){
+    const bottom=element('div','card-bottom');
+    bottom.append(available
+      ? element('span','primary',t.launchLabel)
+      : element('span','',t.status==='planned'?'Незабаром':'Готується до публікації'));
+    c.append(bottom);
+  }
+  return c;
 }
 function render(){const visible=filterTools(tools,'','',status);$('tools').replaceChildren(...visible.map(card));$('result-count').textContent=`Показано ${visible.length} з ${tools.length}`;$('message').hidden=visible.length>0;$('message').textContent=tools.length?'Інструментів із цим статусом поки немає.':'Каталог поки порожній.';}
 async function load(){

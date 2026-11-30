@@ -9,7 +9,6 @@
       "url": "https://roman-khoroshko-tech.github.io/mfc710-rs-monitor-pages-test/",
       "icon": "twisted-pair",
       "iconLabel": "MFC710",
-      "version": "1.00",
       "status": "ready",
       "order": 10
     },
@@ -22,8 +21,7 @@
       "icon": "chart",
       "iconLabel": "MFC2000",
       "status": "beta",
-      "order": 20,
-      "version": "2.1.0"
+      "order": 20
     },
     {
       "id": "mfc710-plc-editor",
@@ -33,7 +31,6 @@
       "url": "https://roman-khoroshko-tech.github.io/MFC710-PLC-editor/",
       "icon": "plc",
       "iconLabel": "MFC710",
-      "version": "0.1.0-rc.2",
       "status": "beta",
       "order": 30
     }

@@ -13,7 +13,7 @@
 | [MFC710-PLC-editor](https://github.com/Roman-Khoroshko-tech/MFC710-PLC-editor) | MFC710 PLC Studio – графічний редактор вбудованого ПЛК | https://roman-khoroshko-tech.github.io/MFC710-PLC-editor/ |
 | [MFC2000-HMI-Graphs-Viewer](https://github.com/Roman-Khoroshko-tech/MFC2000-HMI-Graphs-Viewer) | MFC2000 HMI Graphs Viewer – перегляд CSV-архівів HMI та побудова графіків частоти, струмів, напруг і температур | https://roman-khoroshko-tech.github.io/MFC2000-HMI-Graphs-Viewer/ |
 
-Кожен застосунок публікується з власного репозиторію. Портал бере адреси запуску, статуси та версії з `tools.json`.
+Кожен застосунок публікується з власного репозиторію. Портал бере адреси запуску та статуси з `tools.json`. Номери версій ведуться в репозиторіях застосунків.
 
 ## Файли
 
