@@ -8,6 +8,8 @@ test('production catalog is valid and sorted', () => {
   assert.deepEqual(tools.map(tool => tool.id), [
     'mfc710-rs-monitor',
     'mfc2000-hmi-graphs-viewer',
+    'mfc1000-rs-monitor',
+    'electric-drive-lab',
     'mfc710-plc-editor',
   ]);
   assert.equal(tools[0].status, 'ready');
