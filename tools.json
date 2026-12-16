@@ -4,7 +4,7 @@
     {
       "id": "mfc710-rs-monitor",
       "name": "MFC710 RS Monitor",
-      "description": "Графіки в реальному часі для діагностики, керування та карти параметрування TWERD MFC710 через RS-485.",
+      "description": "Графіки в реальному часі для діагностики, керування та карти параметрування TWERD MFC710 через Modbus RTU.",
       "category": "Моніторинг та керування",
       "url": "https://roman-khoroshko-tech.github.io/mfc710-rs-monitor-pages-test/",
       "icon": "twisted-pair",
@@ -20,7 +20,7 @@
       "url": "https://roman-khoroshko-tech.github.io/MFC2000-HMI-Graphs-Viewer/",
       "icon": "chart",
       "iconLabel": "MFC2000",
-      "status": "beta",
+      "status": "ready",
       "order": 20
     },
     {
