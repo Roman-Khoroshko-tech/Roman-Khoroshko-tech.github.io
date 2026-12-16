@@ -35,16 +35,6 @@
       "order": 25
     },
     {
-      "id": "electric-drive-lab",
-      "name": "Electric Drive Lab",
-      "description": "Довідкова бібліотека з електроприводної техніки, налаштування перетворювачів частоти та діагностики електроприводів.",
-      "category": "Довідкові матеріали",
-      "url": "https://roman-khoroshko-tech.github.io/electric-drive-lab/#catalog",
-      "icon": "book",
-      "status": "ready",
-      "order": 27
-    },
-    {
       "id": "mfc710-plc-editor",
       "name": "MFC710 PLC Studio",
       "description": "Графічний редактор вбудованого ПЛК перетворювача частоти MFC710 для спрощення візуального сприйняття.",
