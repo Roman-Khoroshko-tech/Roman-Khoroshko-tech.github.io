@@ -28,10 +28,10 @@
       "name": "MFC1000 RS Monitor",
       "description": "Графіки в реальному часі, діагностика, керування та робота з картами параметрування TWERD MFC1000 через Modbus та інші протоколи зв’язку.",
       "category": "Моніторинг та керування",
-      "url": null,
+      "url": "https://roman-khoroshko-tech.github.io/mfc1000-rs-monitor/",
       "icon": "twisted-pair",
       "iconLabel": "MFC1000",
-      "status": "development",
+      "status": "beta",
       "order": 25
     },
     {
@@ -39,9 +39,9 @@
       "name": "Electric Drive Lab",
       "description": "Довідкова бібліотека з електроприводної техніки, налаштування перетворювачів частоти та діагностики електроприводів.",
       "category": "Довідкові матеріали",
-      "url": null,
+      "url": "https://roman-khoroshko-tech.github.io/electric-drive-lab/#catalog",
       "icon": "book",
-      "status": "planned",
+      "status": "ready",
       "order": 27
     },
     {
